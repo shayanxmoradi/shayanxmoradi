@@ -35,11 +35,10 @@
 
   ## 🚀 About Me
 
-- 🔭 I’m currently working on Backend/Server and Android development at GeoMobile GmbH 
+- 🔭 I’m currently working on T-Systms on site as  Senior Software Engineer / Backend Development.
 
-- 🌱 Improving my Android and Backend skills.
 
-- 📫 How to reach me **shayan.moradi@tu-dortmund.de**
+- 📫 How to reach me **shayan.moradi@gmx.de**
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/shayan-moradi/](https://www.linkedin.com/in/shayan-moradi/)
 
