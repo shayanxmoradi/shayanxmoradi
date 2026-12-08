@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Shayan 👋</h1>
-<h3 align="center">Java/Kotlin Backend Developer |  Android Developer</h3>
+<h3 align="center">Senior Software Engineer / Backend Development </h3>
 
 <br>
 <p align="center">
